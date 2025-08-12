@@ -1,0 +1,22 @@
+[
+    {
+        "nome": "Gustavo Mathias",
+        "cargo": "Desempregado",
+        "imagem": "./img/Gugu.jpeg"
+    },
+    {
+        "nome": "João Silva",
+        "cargo": "DBA",
+        "imagem": "./img/joao.jpg"
+    },
+    {
+        "nome": "Hugo Pereira",
+        "cargo": "FrontEnd",
+        "imagem": "./img/hugo.jpg"
+    },
+    {
+        "nome": "Ana Maria",
+        "cargo": "BackEnd",
+        "imagem": "./img/ana.jpg"
+    }
+]
