@@ -18,5 +18,10 @@
         "nome": "Ana Maria",
         "cargo": "BackEnd",
         "imagem": "./img/ana.jpg"
+    },
+    {
+        "nome": "Maria Souza",
+        "cargo": "Designer",
+        "imagem": "./img/maria.jpg"
     }
 ]

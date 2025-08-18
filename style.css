@@ -41,37 +41,22 @@ h2 {
     justify-content: center;
     align-items: center;
     border-radius: 30px;
-    width: 350px;
-    height: 280px;
+    width: 310px;
+    height: 240px;
     box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.363);
     background-color: white;
-    gap: 20px;
+    gap: 5px;
 }
 
 .divImg {
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: aqua;
     width: 250px;
     height: 250px;
 }
 
 img {
-    width: 65%;
-    height: 85%;
+    height: 100px;
     border-radius: 100%;
 }
-
-/* @media(max-width: 614px) {
-
-    #geral {
-        flex-direction: column;
-    }
-
-    .cards {
-        width: 200px;
-        height: 150px;
-    }
-
-} */
